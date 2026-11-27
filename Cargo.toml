@@ -9,11 +9,9 @@ test_runner = []
 default = []
 
 [lib]
-crate-type = ["rlib", "cdylib"]
 
 [profile.dev]
 overflow-checks = false
-panic = "abort"
 
 [profile.release]
 overflow-checks = false
@@ -21,4 +19,3 @@ strip = true
 opt-level = "s"
 lto = true
 codegen-units = 1
-panic = "abort"
