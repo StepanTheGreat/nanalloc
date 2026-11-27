@@ -92,7 +92,7 @@ impl NanAlloc {
     }
 
     #[cfg(not(target_arch = "wasm32"))]
-    pub const fn from_state(blocks: &'static BlockAllocator, pools: &'static [ClassPoolList]) -> Self {
+    pub(crate) const fn from_state(blocks: &'static BlockAllocator, pools: &'static [ClassPoolList]) -> Self {
         Self {
             blocks,
             pools
