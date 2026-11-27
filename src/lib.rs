@@ -3,6 +3,9 @@
 #[cfg(all(test, not(target_arch = "wasm32")))]
 extern crate std;
 
+#[cfg(all(not(test), not(target_arch = "wasm32")))]
+compile_error!("nanalloc can only be used in wasm32 contexts");
+
 mod alloc;
 mod buddytree;
 mod util;

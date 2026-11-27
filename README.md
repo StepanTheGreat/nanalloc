@@ -13,6 +13,7 @@ The current size target (no compression) is to be under 2.5KB.
 | Done | Pass internal tests |
 | WIP | Add more miri-specific tests (not only allocate, but also write to allocated regions) |
 | WIP | Add 32-byte pool class |
+| WIP | Refactor tests, move them to a separate crate |
 
 ### Internals
 This allocator internally allocates a single wasm page for its entire bookkeeping - a large binary
